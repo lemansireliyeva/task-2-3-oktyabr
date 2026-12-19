@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Haqqimda</title>
+</head>
+<body>
+ <h1>Haqqimda</h1>
+    <h1>Ləman Şirəliyeva</h1>
+
+    <p>Mən Xəzər Universitetində Kompüter elmləri ixtisası üzrə təhsil alıram. Proqramlaşdırmanı öyrənməyi sevirəm.</p>
+
+    <img src="sekil.jpg" alt="Mənim şəklim" width="300">
+
+    <h2>Sevimli 3 sayt</h2>
+
+    <a href="https://www.linkedln.com" target="_blank">Linkeldn</a>
+    <br><br>
+
+    <a href="https://www.vjudge.com" target="_blank">Vjudge</a>
+    <br><br>
+
+    <a href="https://www.github.com" target="_blank">GitHub</a>
+
+    <h2>Peşə məqsədim</h2>
+
+    <p>Mənim əsas məqsədim <strong>Data Analitik</strong> olmaqdır.Bununla yanaşı, <strong>proqramlaşdırmanı</strong> da yaxşı öyrənmək istəyirəm. Bunun üçün Java dilini öyrənirəm.
+
+</body>
+</html>
+
+<h2>Sifarişlərim</h2>
+<table border="1">
+  <thead>
+    <tr>
+      <th>Məhsul</th>
+      <th>Say</th>
+      <th>Qiymət</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Noutbuk</td>
+      <td>1</td>
+      <td>2800 AZN</td>
+    </tr>
+    <tr>
+      <td>Siçan (Mouse)</td>
+      <td>2</td>
+      <td>40 AZN</td>
+    </tr>
+    <tr>
+      <td>Klaviatura</td>
+      <td>1</td>
+      <td>80 AZN</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<h2>Əlaqə</h2>
+<form action="/contact" method="POST">
+  <div>
+    <label for="ad">Ad:</label><br>
+    <input type="text" id="ad" name="ad">
+  </div>
+  <br>
+  <div>
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required>
+  </div>
+  <br>
+  <div>
+    <label for="mesaj">Mesaj:</label><br>
+    <textarea id="mesaj" name="mesaj" rows="4"></textarea>
+  </div>
+  <br>
+  <button type="submit">Göndər</button>
+</form>
+
+
+<h2>Alış-veriş siyahım</h2>
+<ul>
+  <li class="item">Çörək</li>
+  <li class="item">Yağ</li>
+  <li class="item">Yumurta</li>
+  <li class="item">Duz</li>
+  <li class="item">Tərəvəz</li>
+</ul>
+
+<hr>
+
+
+
+
+
+<div class="profil">
+  <h2>Profil</h2>
+  <p>Mən HTML və CSS öyrənirəm</p>
+</div>
+
+<div class="bacariqlar">
+  <h2>Bacarıqlar</h2>
+  <ul>
+    <li>Phyton</li>
+    <li>JavaScript</li>
+    <li>C++</li>
+  </ul>
+</div>
+
+<div class="elaqe">
+  <h2>Əlaqə</h2>
+  <p>Email: lemansireliyeva492@gmail.com</p>
+  <p>Telefon: +10 311 53 98</p>
+</div>
